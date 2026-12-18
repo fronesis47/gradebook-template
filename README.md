@@ -251,6 +251,5 @@ is merged in.
 ## Privacy
 
 Course repos contain student names, IDs and grades. Keep every course
-repo **private**. This template contains no student data. Before
-committing anything to it, run `git status` and check that
+repo **private**. This template contains no student data – **all names in `gradebook-sample.csv` are completely made up. Before committing anything to it, run `git status` and check that
 `gradebook.csv` isn't listed.

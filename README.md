@@ -36,7 +36,7 @@ Never edit `report.csv` or `registrar.csv`. They're regenerated on every run.
 3. Create `gradebook.csv`:
    - Copy the header row from `gradebook-sample.csv`.
    - Add one row per student from the registrar's roster: ID, then name.
-   - Keep the registrar's name field as is, e.g. `"Berger, Atalia S"`.
+   - Keep the registrar's name field as is, e.g. `"Doe, Jane S"`.
      The quotes are needed because the name contains a comma.
 4. Edit `SCHEME` in `grades.py` for this syllabus: categories, column
    names, weights, max points, drops. Then make sure the header row in

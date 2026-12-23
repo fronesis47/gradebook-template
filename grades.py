@@ -120,8 +120,6 @@ REGISTRAR = "registrar.csv"
 #           must be the same length as `cols`.
 # drop    = optional. How many of the lowest scores to discard before
 #           averaging. Omit, or 0, to keep everything.
-
-# EDIT the SCHEME for each particular course – column names must match!
 SCHEME = {
     "participation": {
         "weight": 0.20,
